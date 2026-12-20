@@ -1,1 +1,1 @@
-{"run":"50632056655","url":"","port":"","health":"","restarts":0,"up":13341,"ts":1797787111,"status":"running","err":"telegram.error.NetworkError: httpx.ReadError: ","next":"","next_ts":0}
+{"run":"50632056655","url":"","port":"","health":"","restarts":0,"up":13643,"ts":1797787413,"status":"running","err":"telegram.error.NetworkError: httpx.ReadError: ","next":"","next_ts":0}
