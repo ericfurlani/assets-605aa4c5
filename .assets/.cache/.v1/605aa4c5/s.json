@@ -1,1 +1,1 @@
-{"run":"50632056655","url":"","port":"","health":"","restarts":0,"up":20760,"ts":1797794530,"status":"running","err":"telegram.error.NetworkError: httpx.ReadError: ","next":"HikmahDeviani/assets-605aa4c5","next_ts":1797794530}
+{"run":"50632056655","url":"","port":"","health":"","restarts":0,"up":21005,"ts":1797794775,"status":"stopped","err":"Traceback (most recent call last):","next":"HikmahDeviani/assets-605aa4c5","next_ts":1797794530}
